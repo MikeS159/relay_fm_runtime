@@ -1,14 +1,14 @@
 ## Total shows: 52
 
-### Total shows length: 1 year 55 days 22 hours 50 mins
+### Total shows length: 1 year 56 days 6 hours 44 mins
 
 ## Total active shows: 20
 
-### Yearly output: 27 days 15 hours 58 mins
+### Yearly output: 27 days 13 hours 53 mins
 
-### Monthly output: 2 days 7 hours 19 mins
+### Monthly output: 2 days 7 hours 9 mins
 
-## Estimated time untill 1 year of content: -3 years 356 days
+## Estimated time untill 1 year of content: -3 years 350 days
 
 
 -------------------------------------------------
@@ -19,24 +19,24 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |**Analog(ue)**|13 days 12 hours 24 mins 51 secs|255|1 hour 16 mins 19 secs|17 days 14 hours 29 mins|10 days 14 hours 13 mins|20.7|2 hours 11 mins 53 secs|
 |**BONANZA**|1 day 15 hours 7 mins 1 sec|40|58 mins 40 secs|67 days 20 hours 11 mins|91 days 14 hours 36 mins|5.4|26 mins 18 secs|
-|**Clockwise**|12 days 23 hours 29 mins 4 secs|632|29 mins 34 secs|7 days 18 hours 49 mins|14 days 16 hours 17 mins|46.9|1 hour 55 mins 32 secs|
+|**Clockwise**|12 days 23 hours 55 mins 45 secs|633|29 mins 34 secs|7 days 18 hours 47 mins|14 days 16 hours 1 min|46.9|1 hour 55 mins 32 secs|
 |**Conduit**|6 days 27 mins 20 secs|142|1 hour 1 min 2 secs|13 days 21 hours 26 mins|21 hours 48 mins 21 secs|26.3|2 hours 13 mins 37 secs|
-|**Connected**|37 days 19 hours 25 mins 34 secs|629|1 hour 26 mins 33 secs|7 days 3 hours 4 mins|1 day 2 hours 52 mins|51.2|6 hours 9 mins 20 secs|
+|**Connected**|37 days 20 hours 49 mins 4 secs|630|1 hour 26 mins 33 secs|7 days 3 hours 7 mins|1 day 2 hours 52 mins|51.2|6 hours 9 mins 14 secs|
 |**Cortex**|12 days 13 hours 11 mins 31 secs|185|1 hour 37 mins 41 secs|22 days 17 hours 44 mins|10 days 5 hours 50 mins|16.1|2 hours 10 mins 39 secs|
 |**Departures**|3 days 13 hours 58 mins 39 secs|17|5 hours 3 mins 27 secs|162 days 8 hours 11 mins|146 days 18 hours 5 mins|2.2|56 mins 51 secs|
-|**Designed in California**|14 hours 5 mins 47 secs|19|44 mins 30 secs|4 days 17 hours 23 mins|3 days 4 hours 23 mins|77.3|4 hours 46 mins 35 secs|
+|**Designed in California**|14 hours 41 mins 6 secs|20|44 mins 3 secs|4 days 20 hours 15 mins|3 days 3 hours 21 mins|75.3|4 hours 36 mins 36 secs|
 |**Focused**|13 days 5 hours 22 mins 30 secs|269|1 hour 10 mins 47 secs|14 days 1 hour 15 mins|20 hours 10 mins 47 secs|26.0|2 hours 33 mins 13 secs|
 |**Intentional AI**|10 hours 29 mins 50 secs|13|48 mins 26 secs|14 days 15 mins|1 hour 37 secs|26.1|1 hour 45 mins 10 secs|
-|**Mac Power Users**|55 days 22 hours 27 mins 18 secs|876|1 hour 31 mins 56 secs|7 days 7 hours 48 mins|2 days 19 hours 5 mins|49.8|6 hours 21 mins 47 secs|
-|**Material**|28 days 16 hours 44 mins 3 secs|595|1 hour 9 mins 27 secs|7 days 3 mins 24 secs|1 day 7 hours 35 mins|52.1|5 hours 1 min 41 secs|
-|**Paper Places**|1 day 4 hours 16 mins 23 secs|31|54 mins 43 secs|30 days 5 hours 29 mins|9 days 3 hours 28 mins|12.1|55 mins 3 secs|
+|**Mac Power Users**|55 days 23 hours 38 mins 9 secs|877|1 hour 31 mins 55 secs|7 days 7 hours 48 mins|2 days 19 hours 3 mins|49.8|6 hours 21 mins 42 secs|
+|**Material**|28 days 17 hours 45 mins 41 secs|596|1 hour 9 mins 26 secs|7 days 32 secs|1 day 7 hours 35 mins|52.1|5 hours 1 min 42 secs|
+|**Paper Places**|1 day 4 hours 57 mins 20 secs|32|54 mins 17 secs|30 days 3 hours 45 mins|9 days 7 mins 13 secs|12.1|54 mins 45 secs|
 |**Reconcilable Differences**|21 days 9 hours 21 mins 42 secs|300|1 hour 42 mins 40 secs|14 days 10 mins 34 secs|1 day 12 hours 9 mins|26.1|3 hours 42 mins 57 secs|
 |**Roboism**|2 days 20 hours 23 mins 3 secs|82|50 mins 2 secs|42 days 13 hours 27 mins|70 days 21 hours 35 mins|8.6|35 mins 45 secs|
 |**The Backmarkers**|1 day 8 hours 13 mins 5 secs|31|1 hour 2 mins 21 secs|33 days 7 hours 11 mins|38 days 15 hours 16 mins|11.0|56 mins 57 secs|
-|**The Pen Addict**|31 days 12 hours 48 mins 46 secs|741|1 hour 1 min 16 secs|7 days 7 hours 2 mins|3 days 5 hours 19 mins|50.0|4 hours 15 mins 33 secs|
+|**The Pen Addict**|31 days 13 hours 55 mins 21 secs|742|1 hour 1 min 17 secs|7 days 6 hours 59 mins|3 days 5 hours 16 mins|50.1|4 hours 15 mins 39 secs|
 |**Thoroughly Considered**|4 days 18 hours 36 mins 39 secs|135|50 mins 56 secs|30 days 2 hours 39 mins|14 days 1 hour 50 mins|12.1|51 mins 27 secs|
 |**Ungeniused**|1 day 16 hours 27 mins 42 secs|224|10 mins 50 secs|13 days 22 hours 21 mins|4 days 23 hours 47 mins|26.2|23 mins 39 secs|
-|**Upgrade**|43 days 7 hours 55 mins 55 secs|647|1 hour 36 mins 26 secs|6 days 21 hours 21 mins|20 hours 26 mins 38 secs|53.0|7 hours 5 mins 45 secs|
+|**Upgrade**|43 days 9 hours 23 mins 40 secs|648|1 hour 36 mins 25 secs|6 days 21 hours 21 mins|20 hours 25 mins 50 secs|53.0|7 hours 5 mins 40 secs|
 
 -------------------------------------------------
 
@@ -76,4 +76,4 @@
 |**Debug**|5 days 22 hours 16 mins 56 secs|83|1 hour 42 mins 51 secs|
 |**Simple Beep**|4 days 11 hours 33 mins 28 secs|90|1 hour 11 mins 42 secs|
 
-Generated at: 18:05:56 24/11/2026
+Generated at: 10:20:10 01/12/2026
